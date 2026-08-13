@@ -1,3 +1,5 @@
+
+
 # BiliResourceDownloader
 
 ![MIT](https://img.shields.io/github/license/LightQuanta/BiliResourceDownloader
@@ -26,8 +28,7 @@
 
 1. [蓝奏云（仅Windows版）](https://lightquanta.lanzn.com/inQGh2ggo60f)，密码：cx01
 
-2. 查看项目发行版（Release），Windows用户请下载 `
-biliresourcedownloader_版本号_x64-setup.exe`
+2. 查看项目发行版（Release），Windows用户请下载 `biliresourcedownloader_1.2.0_x64-setup.exe`
 
 ## 文档
 
